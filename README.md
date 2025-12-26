@@ -13,7 +13,6 @@
 - Veri Bilimi & Analitik / Data Science & Analytics  
 - Makine Öğrenmesi / Machine Learning  
 - Derin Öğrenme / Deep Learning  
-- Python ile Uygulama Geliştirme / Python Development
 
 ---
 
